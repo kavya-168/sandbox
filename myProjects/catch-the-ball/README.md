@@ -1,28 +1,23 @@
----WARNING---
--> NO FOR() loop
--> Not morethan 5 conditions
+# Project notes
 
----
+## WARNING
 
----DID---
+- NO FOR() loop
+- Not morethan 5 conditions
 
--> Generate balls
--> Killing balls when they are out of the screen
--> Moving basket according to the user inputs
--> Set background (bgColor, score)
+## DID
 
----
+- Generate balls
+- Killing balls when they are out of the screen
+- Moving basket according to the user inputs
+- Set background (bgColor, score)
 
----NEXT---
+## NEXT
 
--> Check collision
--> kill balls
--> Increment score
+- Check collision
+- kill balls
+- Increment score
 
----
+## ADD
 
----ADD---
-
--> Gravity to balls
-
----
+- Gravity to balls
